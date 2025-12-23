@@ -1,0 +1,60 @@
+# ==============================
+# Normalização de fim de linha
+# ==============================
+* text=auto
+
+# Windows
+*.bat text eol=crlf
+
+# Unix / scripts
+*.sh text eol=lf
+
+# ==============================
+# Código-fonte (LF sempre)
+# ==============================
+*.js     text eol=lf
+*.cjs    text eol=lf
+*.mjs    text eol=lf
+*.json   text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.env    text eol=lf
+
+# Views / Frontend
+*.ejs    text eol=lf
+*.html   text eol=lf
+*.css    text eol=lf
+*.scss   text eol=lf
+
+# ==============================
+# Arquivos binários (sem diff)
+# ==============================
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.webp  binary
+*.ico   binary
+*.pdf   binary
+*.woff  binary
+*.woff2 binary
+*.ttf   binary
+*.eot   binary
+
+# ==============================
+# Lockfiles e vendor
+# ==============================
+package-lock.json text eol=lf
+
+# ==============================
+# Evitar ruído em diffs
+# ==============================
+*.min.js  -diff
+*.min.css -diff
+
+# ==============================
+# Linguist (GitHub)
+# ==============================
+dist/* linguist-generated=true
+build/* linguist-generated=true
+public/build/* linguist-generated=true
